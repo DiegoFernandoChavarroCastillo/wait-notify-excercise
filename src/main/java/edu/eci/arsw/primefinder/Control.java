@@ -40,5 +40,12 @@ public class Control extends Thread {
             pft[i].start();
         }
     }
+
+
+    public void pauseAll() {
+        for(int i = 0;i < NTHREADS;i++ ) {
+            pft[i].wait();
+        }
+    }
     
 }
