@@ -3,7 +3,10 @@ package edu.eci.arsw.primefinder;
 public class Main {
 
     public static void main(String[] args) {
-        Control control = Control.newControl();
+        
+        PauseController pauseController = new PauseController();
+        Control control = Control.newControl(pauseController);
+        
         
         control.start();
 
